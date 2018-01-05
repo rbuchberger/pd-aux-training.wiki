@@ -1,7 +1,7 @@
 Didn't see a better place to put this. Needed a place to copy-paste things for later use:
 
 
-Idea scratchpad
+### Idea scratchpad
 --Category dropdown (4 or 5 options plus "other") for timecards? 
 --Add timecard and training completion list to user show page
   -- route timecards under users? Maybe there's a better way to do your routing
@@ -9,23 +9,23 @@ Idea scratchpad
 --Youtube playlist support?
 
 
----- controller tests copy-paste
+### ---- controller tests copy-paste
 
-  include Devise::Test::IntegrationHelpers
+`  include Devise::Test::IntegrationHelpers`
   
-  # --- Things that should work
-    # --- Deputy tests
+  `# --- Things that should work`
+    `# --- Deputy tests`
     
-    # --- Trainer tests
+    `# --- Trainer tests`
     
-    # --- Admin tests
+    `# --- Admin tests`
   
   
-  # --- Things that shouldn't work
-    # --- Deputy tests
+  `# --- Things that shouldn't work`
+    `# --- Deputy tests`
     
-    # --- Trainer tests
+    `# --- Trainer tests`
     
-    # --- Admin tests  
+    `# --- Admin tests  `
   
   
